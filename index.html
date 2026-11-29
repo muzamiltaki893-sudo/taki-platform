@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#062a6e">
+<title>منصة اختبارات كلية علوم الحاسوب وتقانة المعلومات</title>
+<link rel="icon" href="assets/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"/></symbol><symbol id="i-horn" viewBox="0 0 24 24"><path fill="currentColor" d="M3 9h4l9-5v16l-9-5H3zM7 16h3l1 5H8zM18 8l3-2 1 1.5-3 2zM19 11h4v2h-4zM18 16l1-1.5 3 2-1 1.5z"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.5 5.7 21l1.5-7L2 9.300l7-.8z"/></symbol><symbol id="i-cap" viewBox="0 0 24 24"><path fill="currentColor" d="M12 4L1 9l11 5 9-4.100V16h2V9zM5 13v4c2 3 12 3 14 0v-4l-7 3.200z"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path fill="currentColor" d="M8 2h8v2h3a1 1 0 011 1v16a1 1 0 01-1 1H5a1 1 0 01-1-1V5a1 1 0 011-1h3zm1 2v2h6V4z"/><path stroke="#fff" stroke-width="1.6" fill="none" d="M7 10l1 1 2-2M12 10h5M7 14l1 1 2-2M12 14h5M7 18h2M12 18h5"/></symbol><symbol id="i-cup" viewBox="0 0 24 24"><path fill="currentColor" d="M6 2h12v2h4v3c0 3-2 5-4.500 5C16.500 14 15 15 13 15.500V18h4v4H7v-4h4v-2.500C9 15 7.500 14 6.500 12 4 12 2 10 2 7V4h4zM4 6v1c0 1.500 1 2.700 2 3V6zm14 0v4c1-.3 2-1.500 2-3V6z"/></symbol><symbol id="i-cal" viewBox="0 0 24 24"><path fill="currentColor" d="M6 2h2v2h8V2h2v2h3v18H3V4h3zM5 9v11h14V9zm2 2h3v3H7zm4 0h3v3h-3zm4 0h2v3h-2zm-8 5h3v3H7zm4 0h3v3h-3z"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M12 11v7M12 6.5v.2" stroke="#0a3a8c" stroke-width="3" stroke-linecap="round"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 3 5v14c2-1 6-1 9 1 3-2 7-2 9-1V5c-2-1-6-1-9 1zm0 0v14M6 9h3M6 12h3M15 9h3M15 12h3" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></symbol><symbol id="i-bookf" viewBox="0 0 24 24"><path fill="currentColor" d="M11 6C8 3.500 4 3.500 1 5v15c3-1.500 7-1.500 10 1zM13 6c3-2.500 7-2.500 10-1v15c-3-1.500-7-1.500-10 1z"/></symbol><symbol id="i-left" viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/></symbol><symbol id="i-dleft" viewBox="0 0 24 24"><path d="M12 5l-7 7 7 7M20 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/></symbol></svg>
+<div id="app">
+  <main id="view"></main>
+  <footer id="foot">
+    <div class="foot-line"><span>© جميع الحقوق محفوظة - كلية علوم الحاسوب وتقانة المعلومات</span></div>
+    <div class="foot-heart"><span>♥</span></div>
+  </footer>
+</div>
+<div id="drawer" class="drawer" hidden></div>
+<div id="tools" class="tool-win" hidden>
+  <div class="tool-head">
+    <button data-tool="calc">🧮 الآلة الحاسبة</button>
+    <button data-tool="word">📝 محرر النصوص</button>
+    <span id="toolTimer"></span>
+    <button class="x" id="toolClose">✕ إغلاق</button>
+  </div>
+  <div id="calcHost"></div>
+  <div id="wordHost"></div>
+</div>
+<div id="modal" class="modal" hidden></div>
+<div id="toast"></div>
+<script src="questions/subjects.js"></script>
+<script src="questions/linear_algebra.js"></script>
+<script src="questions/arabic.js"></script>
+<script src="questions/quran.js"></script>
+<script src="questions/db_concepts.js"></script>
+<script src="questions/databases1.js"></script>
+<script src="questions/dsa.js"></script>
+<script src="questions/programming1.js"></script>
+<script src="questions/digital_design.js"></script>
+<script src="questions/mis.js"></script>
+<script src="questions/operations_research.js"></script>
+<script src="questions/electronics.js"></script>
+<script src="questions/internet.js"></script>
+<script src="questions/is_principles.js"></script>
+<script src="questions/statistics.js"></script>
+<script src="js/pdf.js"></script>
+<script src="js/app.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/word.js"></script>
+<script src="js/games.js"></script>
+<script>App.start();</script>
+</body>
+</html>
